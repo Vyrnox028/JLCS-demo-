@@ -1,0 +1,6 @@
+{
+  "name": "Jay Laxmi Crane Service (Demo)",
+  "description": "One-page mobile-first demo website for Jay Laxmi Crane Service, Zero Mile, LakhanjhariDamka Road, Purnea, Bihar. Placeholder and sample content only.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

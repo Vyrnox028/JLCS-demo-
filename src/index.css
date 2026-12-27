@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Barlow Condensed", system-ui, -apple-system, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+
+  --color-crane-yellow: #FACC15;
+  --color-crane-yellow-dark: #EAB308;
+  --color-charcoal: #18181B;
+  --color-charcoal-deep: #111113;
+  --color-charcoal-card: #222226;
+  --color-whatsapp: #15803D;
+  --color-whatsapp-hover: #166534;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 4rem;
+}
+
+body {
+  font-family: var(--font-sans);
+  overflow-x: clip;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+/* Restrained industrial hazard accent bar used as structural divider */
+.hazard-stripe {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    #FACC15,
+    #FACC15 10px,
+    #18181B 10px,
+    #18181B 20px
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
